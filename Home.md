@@ -1,6 +1,5 @@
 Welcome to the wForm wiki!
 
-Installation
-
-
-Template Guidelines
+This poor Wiki contains:
++ Installation procedures
++ Word Template Guidelines and examples
